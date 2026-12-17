@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "MixedSatoTate",
+  "definition_names": [],
+  "theorem_names": [
+    "MixedSatoTate.sec1_2_C_two_cos",
+    "MixedSatoTate.sec1_2_measures",
+    "MixedSatoTate.sec1_2_mean_zero",
+    "MixedSatoTate.sec1_2_even_mean_zero_plus",
+    "MixedSatoTate.formula_3_5",
+    "MixedSatoTate.sec1_2_iteration",
+    "MixedSatoTate.sec4_1_closure",
+    "MixedSatoTate.sec4_1_subnormal_normal_generator",
+    "MixedSatoTate.sec4_1_normal_generator",
+    "MixedSatoTate.sec4_1_subgroup",
+    "MixedSatoTate.sec4_1_map",
+    "MixedSatoTate.sec4_1_join",
+    "MixedSatoTate.sec1_3_accessible",
+    "MixedSatoTate.sec3_5_p_part",
+    "MixedSatoTate.sec3_5_partition",
+    "MixedSatoTate.sec3_5_conj",
+    "MixedSatoTate.sec3_5_lines_constant",
+    "MixedSatoTate.sec3_5_orbit_fills_part",
+    "MixedSatoTate.sec3_7_p_group",
+    "MixedSatoTate.formula_4_2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
