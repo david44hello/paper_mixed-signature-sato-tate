@@ -2,7 +2,8 @@
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
 **Release:** `v201` (December 17, 2026)  
-**Zenodo Concept DOI:** [10.5281/zenodo.25317936](https://doi.org/10.5281/zenodo.25317936)
+**Zenodo Concept DOI:** [10.5281/zenodo.25317936](https://doi.org/10.5281/zenodo.25317936)  
+**Hexagon:** [hexagon:2612.03305](https://hexagonmath.org/2612.03305)
 
 This repository contains the frozen manuscript (`v201`), public LaTeX source, and Lean 4 formalization companion (`lean/` and `comparator/`) for *Sato–Tate Breaks the Totally Real Barrier, Up to Sign*.
 
