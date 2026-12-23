@@ -1,38 +1,27 @@
 # Sato–Tate Breaks the Totally Real Barrier, Up to Sign
 
-**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v201` (December 17, 2026)  
-**Zenodo Concept DOI:** [10.5281/zenodo.25317936](https://doi.org/10.5281/zenodo.25317936)  
-**Hexagon:** [hexagon:2612.03305](https://hexagonmath.org/2612.03305)
+**Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))
+**Version:** v2
+**Permanent record:** https://mathpreprints.org/MPMKU.TXBFR
+**Zenodo DOI (v2):** https://doi.org/10.5281/zenodo.25548876
+**Zenodo Concept DOI (all versions):** https://doi.org/10.5281/zenodo.25317936
+**Hexagon preprint:** https://hexagonmath.org/2612.03305
+**Timestamp proofs:** https://github.com/david44hello/paper_mixed-signature-sato-tate/tree/main/timestamps
 
-This repository contains the frozen manuscript (`v201`), public LaTeX source, and Lean 4 formalization companion (`lean/` and `comparator/`) for *Sato–Tate Breaks the Totally Real Barrier, Up to Sign*.
+[Read the v2 paper](paper/mixed_signature_sato_tate_v2.pdf) · [v2 LaTeX source](paper/mixed_signature_sato_tate_v2.tex)
 
-## Repository Contents
+## Abstract
 
-| Path | Description |
-| --- | --- |
-| `paper/mixed_signature_sato_tate_v201.pdf` | Frozen `v201` manuscript PDF (99 pages) |
-| `paper/mixed_signature_sato_tate.tex` | Public LaTeX source for `v201` (with `paper/figs/`) |
-| `lean/` | Pure-Mathlib Lean 4 (`v4.35.0`) formalization (`MixedSatoTate`, `20` unconditional `PROVED` declarations, `0` custom axioms) |
-| `comparator/` | Sandboxed `lake comparator` challenge file (`Challenge.lean`), configuration (`comparator.json`), and verification guide (`nanoda 0.4.32`) |
-| `SHA256SUMS` | SHA-256 checksums for the manuscript, source, repository metadata, and frozen statement digest |
+Over a mixed-signature number field, one with both real and nonreal embeddings, the automorphy of elliptic curves and of their symmetric powers remains largely open. For non-CM elliptic curves over a totally real field F, without modularity assumptions or excluded j-invariants, we nevertheless prove the folded Sato–Tate law for the absolute normalized trace in every Frobenius conjugacy class, over every intermediate field E of a finite Galois extension L/F that is solvable over a totally real or CM Galois subextension, mixed-signature E included, and over every cyclic tower above E. We pinpoint the exact 2-primary subnormal centralizer obstruction to isolating classes by our signed descent method; when it vanishes, the signed Sato–Tate law for one curve and the joint law for two geometrically nonisogenous curves hold in every class. We further characterize cyclic-tower induction via prime-power centralizers for solvable groups and central covers of A₄, S₄, A₅, S₅, derive exact all-place completed functional equations for all symmetric powers twisted by arbitrary native GL₂ cusps over mixed fields, construct realizations for every finite solvable intrinsic group at arbitrary Fitting height, and establish local and zero-counting criteria for strong automorphic base change.
 
-## Lean 4 Verification Scope
+## Lean 4 Verification
 
-- **Scope (`20` unconditional `PROVED`, `0` conditional, `9` rows kept in paper, `0` custom axioms):** Key finite-group steps of the proofs are verified in Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) and checked with `lake comparator` using `nanoda 0.4.32`. See [`lean/README.md`](lean/README.md), [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv), [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md), and [`comparator/README.md`](comparator/README.md) for verification instructions and theorem-by-theorem mappings.
-
-## How to Verify
-
-From the repository root:
-
-```bash
-sha256sum -c lean/FROZEN_STATEMENTS_SHA256SUMS
-(cd lean && bash scripts/check.sh)
-```
-
-For the sandboxed comparator check (`nanoda 0.4.32`), see [`comparator/README.md`](comparator/README.md).
+Lean 4 source: https://github.com/david44hello/paper_mixed-signature-sato-tate/tree/v2/lean (checked with `lake comparator` using `nanoda` 0.4.32). All 20 checked statements (the group partition into parts B_g in Theorem A.2 and stable-closure properties in Sections 3.5 and 4.1, accessible and subnormal subgroups and Wielandt's join theorem in Sections 1.3 and 4.1, normal two-groups in Section 3.7, semicircle moments of C_j in Section 1.2, and identities (3.5) and (4.2)) are proved unconditionally using only Lean's three standard axioms. Theorems A–E themselves, which rest on automorphic representations, base change, completed L-functions, and character-theoretic arguments, are not formalized in Lean as stated.
 
 ## License
 
-- Manuscript (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
-- Lean 4 formalization companion, comparator configuration, and repository documentation (`lean/`, `comparator/`, and root documentation): Copyright (C) Dave Goel 2026–now. Licensed under the Apache License, Version 2.0; see [`LICENSE`](LICENSE) and [`LICENSE-APACHE`](LICENSE-APACHE).
+- **Manuscript and LaTeX source (`paper/`):** All rights reserved.
+- **Lean 4 formalization (`lean/`):** Licensed under the Apache License, Version 2.0 (see `LICENSE`).
+
+<!-- TIMESTAMP_PROOFS_START -->
+<!-- TIMESTAMP_PROOFS_END -->
